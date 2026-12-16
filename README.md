@@ -1,7 +1,7 @@
 
-<!-- ================================================== -->
-<!--                   PROFILE HEADER                  -->
-<!-- ================================================== -->
+<!-- ================================================= -->
+<!--                    PROFILE HEADER                -->
+<!-- ================================================= -->
 
 <h1 align="center">Hi 👋, I'm Ramesh</h1>
 
@@ -10,13 +10,11 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=800&lines=Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Full-Stack+Web+Developer;Python+%26+JavaScript+Developer;Building+AI-Powered+Applications;Turning+Ideas+Into+Real+Projects" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=850&lines=Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Full-Stack+Web+Developer;Python+%26+JavaScript+Developer;Building+AI-Powered+Applications;Turning+Ideas+Into+Real+Projects" alt="Typing Animation" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ramesh089">
-    <img src="https://komarev.com/ghpvc/?username=Ramesh089&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Ramesh089&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
@@ -128,7 +126,7 @@
 
 | Project | Description | Technologies |
 |---|---|---|
-| 🌾 FarmSphere / K-SDRIP | Full-stack smart agriculture platform integrating leaf disease detection and farmer-focused services. | React, JavaScript, Backend, Database, ML |
+| 🌾 FarmSphere / K-SDRIP | Smart agriculture platform integrating leaf disease detection and farmer-focused services. | React, JavaScript, Backend, Database, ML |
 | 🧳 Tourist AI Hub | AI-powered travel companion with personalized itineraries and travel recommendations. | React, Node.js, AI |
 | 📄 RecruitIQ | Resume screening and candidate skill-matching application. | Python, Django, NLP |
 | 🔐 Cyber Crime Awareness Portal | Cybersecurity education and awareness platform with interactive learning features. | Django, HTML, CSS, JavaScript |
@@ -145,40 +143,34 @@
 
 ---
 
-<!-- ================================================== -->
-<!--              GITHUB STATISTICS                     -->
-<!-- ================================================== -->
-
 ## 📊 GitHub Statistics
 
 <table align="center">
   <tr>
     <td align="center" width="50%">
       <img
-        src="https://github-readme-stats.vercel.app/api?username=Ramesh089&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
-        alt="GitHub Stats"
+        src="https://github-readme-stats.vercel.app/api?username=Ramesh089&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&number_format=long&cache_seconds=1800"
+        alt="GitHub Statistics"
+        width="100%"
       />
     </td>
     <td align="center" width="50%">
       <img
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramesh089&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramesh089&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&cache_seconds=1800"
         alt="Top Languages"
+        width="100%"
       />
     </td>
   </tr>
 </table>
 
-<br/>
-
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=Ramesh089&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"
+    src="https://streak-stats.demolab.com?user=Ramesh089&theme=tokyonight&hide_border=true"
     alt="GitHub Contribution Streak"
-    width="65%"
+    width="70%"
   />
 </p>
-
-<br/>
 
 <p align="center">
   <img
@@ -186,6 +178,12 @@
     alt="GitHub Contribution Graph"
     width="95%"
   />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ramesh089">
+    View Complete GitHub Profile
+  </a>
 </p>
 
 ---
@@ -226,4 +224,4 @@
   <i>Thanks for visiting my profile! Let's connect and build something amazing.</i>
 </p>
 
-<!-- ======================== END ====================== -->
+<!-- ====================== END ====================== -->
